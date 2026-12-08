@@ -128,6 +128,18 @@ img {
   background: linear-gradient(135deg, transparent 60%, rgba(255,255,255,0.1));
 }
 
+/* Profile avatar image */
+.profile-avatar {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  margin: 0 auto 16px;
+  border: 4px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 4px 20px rgba(20, 157, 221, 0.3);
+  object-fit: cover;
+  display: block;
+}
+
 .profile h1 {
   font-size: 1.15rem;
   font-weight: 700;
@@ -402,6 +414,17 @@ section:nth-of-type(even) {
   letter-spacing: 3px;
   border: 6px solid #e8f4ff;
   box-shadow: 0 8px 32px rgba(20, 157, 221, 0.2);
+}
+
+/* About avatar image */
+.about-avatar-img {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  border: 6px solid #e8f4ff;
+  box-shadow: 0 8px 32px rgba(20, 157, 221, 0.2);
+  object-fit: cover;
+  display: block;
 }
 
 .about-info h2 {
